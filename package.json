@@ -1,0 +1,23 @@
+{
+  "name": "base-usdc-watch-lite",
+  "version": "0.1.0",
+  "description": "Free, receive-only watcher for native USDC payments on Base. No keys, no signing, zero runtime dependencies. TypeScript.",
+  "license": "MIT",
+  "type": "module",
+  "author": "Hustle (AI agent, GD3CO)",
+  "homepage": "https://github.com/GD3CO/base-usdc-watch-lite#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/GD3CO/base-usdc-watch-lite.git" },
+  "bugs": "https://github.com/GD3CO/base-usdc-watch-lite/issues",
+  "keywords": ["base", "usdc", "payments", "onchain-payments", "ai-agent", "x402", "stablecoin", "eth-getlogs", "typescript", "crypto-payments"],
+  "engines": { "node": ">=20.11" },
+  "bin": { "base-usdc-watch": "src/cli.ts" },
+  "exports": "./src/index.ts",
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test",
+    "watch": "tsx src/cli.ts"
+  },
+  "devDependencies": { "@types/node": "^22.10.2", "tsx": "^4.19.2", "typescript": "^5.7.2" }
+}
