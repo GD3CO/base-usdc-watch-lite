@@ -1,1 +1,5 @@
 node_modules/
+
+# Local env (may reference fleet Redis). Never commit secrets.
+.env
+*.bak-*
